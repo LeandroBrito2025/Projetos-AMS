@@ -12,8 +12,8 @@ confira com `python teste.py`.
 
 | variável | tipo | n | faltantes | média | mediana | desvio | Q1 | Q3 | AIQ | mín | máx |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| id_caso | categórica (60 valores; moda: C09) | 60 | 0 | — | — | — | — | — | — | — | — |
-| data | categórica (30 valores; moda: 2026-03-03) | 60 | 0 | — | — | — | — | — | — | — | — |
+| id_caso | categórica (60 valores; moda: C28) | 60 | 0 | — | — | — | — | — | — | — | — |
+| data | categórica (30 valores; moda: 2026-04-10) | 60 | 0 | — | — | — | — | — | — | — | — |
 | tipo_maquina | categórica (4 valores; moda: PRENSA) | 60 | 0 | — | — | — | — | — | — | — | — |
 | idade_meses | numérica | 60 | 0 | 52.1833 | 53.0000 | 28.3067 | 36.0000 | 64.0000 | 28.0000 | 3.0000 | 216.0000 |
 | temperatura_c | numérica | 60 | 0 | 65.7617 | 63.0000 | 7.1741 | 61.0000 | 66.6250 | 5.6250 | 58.0000 | 83.0000 |
